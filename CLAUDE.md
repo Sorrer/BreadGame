@@ -4,7 +4,7 @@
 
 When generating or modifying code in this Unity project, you must do the following WITH A TASK AGENT:
 
-1. **Run the Unity tests** after making code changes run the following with a 30 minute command time out since it takes multiple minutes to run:
+1. **Run the Unity tests** after making code changes run the following with a **30 minute command timeout** since it takes multiple minutes to run:
    ```bash
    ./Tools/run-unity-tests.sh
    ```
